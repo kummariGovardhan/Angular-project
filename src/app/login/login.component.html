@@ -1,0 +1,102 @@
+<!-- <div class="container">
+
+    
+    <div class="row">
+        
+
+
+
+        <div class="col-md-8">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/011/432/528/small/enter-login-and-password-registration-page-on-screen-sign-in-to-your-account-creative-metaphor-login-page-mobile-app-with-user-page-flat-illustration-vector.jpg"
+                width="800">
+        </div>
+
+        <div class="col-md-4">
+            <div class="top">
+
+                <form action="" (ngSubmit)="checklogin()" ngNativeValidate>
+                    <div class="form-group">
+
+                        <label for="" class="form-label">Usernane </label>
+
+                        <input type="text" class="form-control" name="uname" [(ngModel)]="username" required=""
+                            placeholder="username">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="" class="form-label">password</label>
+
+                        <input type="password" class="form-control" name="pwd" [(ngModel)]="password" required
+                            placeholder="password">
+
+                    </div>
+
+                    <div class="form-group pt-3">
+
+                        <button class="btn btn-primary" type="submit">Login</button>
+
+                        <button type="reset" class="btn btn-danger">Cancel</button>
+
+
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </div> -->
+    <div class="container-fluid vh-100 d-flex align-items-center justify-content-center">
+
+  <div class="row w-75 shadow-lg rounded overflow-hidden">
+
+    <!-- IMAGE SIDE -->
+    <div class="col-md-6 p-0">
+      <img 
+        src="https://img.freepik.com/free-vector/mobile-login-concept-illustration_114360-83.jpg"
+        class="img-fluid w-100 h-100"
+        style="object-fit: cover;">
+    </div>
+
+    <!-- LOGIN FORM -->
+    <div class="col-md-6 bg-white d-flex align-items-center">
+      <div class="w-100 p-5">
+
+        <h2 class="text-center mb-4">Login</h2>
+
+        <form (ngSubmit)="checklogin()" ngNativeValidate>
+
+          <div class="mb-3">
+            <label class="form-label">Username</label>
+            <input type="text" class="form-control"
+                   name="uname"
+                   [(ngModel)]="username"
+                   required
+                   placeholder="Enter username">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control"
+                   name="pwd"
+                   [(ngModel)]="password"
+                   required
+                   placeholder="Enter password">
+          </div>
+
+          <div class="d-grid mb-2">
+            <button class="btn btn-primary" type="submit">Login</button>
+          </div>
+
+          <div class="text-center">
+            <button type="reset" class="btn btn-link text-danger">Cancel</button>
+          </div>
+
+        </form>
+
+      </div>
+    </div>
+
+  </div>
+
+</div>

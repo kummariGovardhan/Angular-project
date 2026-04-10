@@ -1,0 +1,33 @@
+/* Card styling */
+.product-card {
+  transition: all 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Card hover lift */
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Image container fix */
+.card-header {
+  overflow: hidden;
+}
+
+/* Image smooth zoom */
+.product-img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* Image scale on hover */
+.product-card:hover .product-img {
+  transform: scale(1.1);
+}
+.over:hover{
+    transform: scale(1.5);
+}

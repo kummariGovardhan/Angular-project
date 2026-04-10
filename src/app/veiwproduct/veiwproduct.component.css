@@ -1,0 +1,32 @@
+/* Card scale */
+/* .product-card {
+  transition: all 0.3s ease;
+  border-radius: 15px;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* Image zoom */
+/* .product-img {
+  transition: 0.3s;
+}
+
+.product-card:hover .product-img {
+  transform: scale(1.1);
+}
+
+ Button hover 
+.btn-buy {
+  transition: 0.3s;
+}
+
+.btn-buy:hover {
+  transform: scale(1.1);
+  background-color: #0b5ed7;
+} */ 
+ .over:hover{
+    transform: scale(1.1);
+}
